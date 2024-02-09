@@ -12,6 +12,8 @@
 
 * dyphire的mpv配置：https://github.com/dyphire/mpv-config
 
+* mpv菜单脚本：https://github.com/tsl0922/mpv-menu-plugin
+
 * 汉化版说明书：https://hooke007.github.io/official_man/mpv.html
 
 * Anime4K：https://github.com/bloc97/Anime4K
