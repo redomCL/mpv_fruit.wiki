@@ -22,6 +22,8 @@
 
 * NNEDI3 : https://github.com/bjin/mpv-prescalers
 
+* simple-mpv-webui : https://github.com/open-dynaMIX/simple-mpv-webui
+
 * 关于lanczos和jinc的关系：https://zhuanlan.zhihu.com/p/103910606
 
 * Anime字幕下载站提供的字体库：https://cloud.404.website/
