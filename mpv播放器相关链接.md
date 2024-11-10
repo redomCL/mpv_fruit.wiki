@@ -12,7 +12,7 @@
 
 * mpv player 官网 : https://mpv.io/
 
-* mpv player 官方脚本汇总 : https://github.com/mpv-player/mpv/wiki/User-Scripts
+* mpv player 官方对脚本进行汇总 : https://github.com/mpv-player/mpv/wiki/User-Scripts
 
 * mpv player 编译（shinchitro） : https://github.com/shinchiro/mpv-winbuild-cmake/releases
 
